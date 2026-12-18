@@ -2,8 +2,6 @@
 
 **Computer Science MSc Student | Network & Infrastructure Security**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jakub-kozienski/)
-
 ## About Me
 
 I'm a Computer Science master's student specializing in Cybersecurity at Cracow University of Technology.
